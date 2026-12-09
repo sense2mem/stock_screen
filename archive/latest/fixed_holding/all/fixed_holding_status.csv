@@ -18,11 +18,8 @@
 2026-09-17,8771.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-18,4290.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-24,3093.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
-2026-09-25,3964.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-25,3964.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
-2026-09-25,7956.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-25,7956.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
-2026-09-25,9031.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-25,9031.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-28,7956.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-28,7956.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
@@ -139,3 +136,9 @@
 2026-12-04,6737.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-12-04,6737.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-12-04,6737.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,5,NO_NEXT_TRADING_DAY,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,10,NO_NEXT_TRADING_DAY,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,20,NO_NEXT_TRADING_DAY,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,40,NO_NEXT_TRADING_DAY,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,50,NO_NEXT_TRADING_DAY,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,60,NO_NEXT_TRADING_DAY,fixed holding period cannot yet be evaluated
