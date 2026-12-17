@@ -11,8 +11,8 @@
 2026-05-18,6201.T,40,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
 2026-05-18,6201.T,50,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
 2026-05-18,6201.T,60,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
-2026-09-16,7818.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
-2026-09-16,8771.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-09-16,7818.T,60,NO_PRICE_DATA,fixed holding period cannot yet be evaluated
+2026-09-16,8771.T,60,NO_PRICE_DATA,fixed holding period cannot yet be evaluated
 2026-09-18,4290.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-24,3093.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
 2026-09-25,3964.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
