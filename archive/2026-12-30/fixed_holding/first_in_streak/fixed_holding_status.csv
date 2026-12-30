@@ -1,0 +1,87 @@
+﻿signal_date,ticker,holding_days,status,message
+2026-03-25,5352.T,5,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-03-25,5352.T,10,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-03-25,5352.T,20,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-03-25,5352.T,40,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-03-25,5352.T,50,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-03-25,5352.T,60,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-05-18,6201.T,5,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-05-18,6201.T,10,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-05-18,6201.T,20,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-05-18,6201.T,40,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-05-18,6201.T,50,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-05-18,6201.T,60,PRICE_DOWNLOAD_FAILED,empty or incomplete price response
+2026-10-07,7581.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-13,7516.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-13,9347.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-13,9706.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-13,9744.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-14,8163.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-15,6465.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-16,3087.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-19,3050.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-19,3333.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-19,4526.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-19,7951.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-19,8074.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-19,8985.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-21,8923.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-21,8923.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-29,2801.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-29,2801.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-30,2229.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-10-30,2229.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-02,9948.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-02,9948.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-04,5108.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-04,5108.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-04,5108.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-09,5101.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-09,5101.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-09,5101.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-09,7630.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-09,7630.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-09,7630.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,1879.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,1879.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,1879.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,2782.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,2782.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,2782.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,3167.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,3167.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,3167.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,8566.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,8566.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-11-16,8566.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-04,6737.T,20,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-04,6737.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-04,6737.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-04,6737.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,20,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-09,6750.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-22,7752.T,10,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-22,7752.T,20,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-22,7752.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-22,7752.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-22,7752.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-24,4812.T,5,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-24,4812.T,10,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-24,4812.T,20,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-24,4812.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-24,4812.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-24,4812.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,8739.T,5,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,8739.T,10,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,8739.T,20,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,8739.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,8739.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,8739.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,9757.T,5,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,9757.T,10,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,9757.T,20,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,9757.T,40,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,9757.T,50,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
+2026-12-25,9757.T,60,OPEN_INSUFFICIENT_DAYS,fixed holding period cannot yet be evaluated
